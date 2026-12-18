@@ -1,4 +1,23 @@
-{
+{	
+	"zenos is 5":{
+		"name":"zenos is 5",
+		"ytcode":"WoFurs5WE8U",
+		"id":"131892240",
+		"victors":"1",
+		"creatorpoints":"1",
+		"publisher":"fiestygd",
+		"verifier":"ZenosSins",
+		"list":[
+				{
+						"name":"AerialShard",
+						"link":"https://youtu.be/OgJc0vFP5Sg"
+				},
+				{
+						"name":"tFluffy",
+						"link":"https://youtu.be/E00n6NUnhsY"
+				}
+			]
+		},
 	"Ecliptic":{
 		"name":"Ecliptic",
 		"ytcode":"Qe8dLOAjluc",
@@ -1463,28 +1482,5 @@
 				"link":"https://youtu.be/nrX7vyrk2iE"
 			}
 		]
-	},
-	"My Flesh":{
-		"name":"My Flesh",
-		"ytcode":"zqWuaSlW87M",
-		"id":"105587319",
-		"victors":"2",
-		"creatorpoints":"1",
-		"publisher":"L3xxxy",
-		"verifier":"L3xxxy",
-		"list":[
-			{
-				"name":"ZenosSins",
-				"link":"https://www.youtube.com/watch?v=8jNpvIKjBOU"
-			},
-			{
-				"name":"tFluffy",
-				"link":"https://www.youtube.com/watch?v=vXB1mYlu9qo"
-			},
-			{
-				"name":"AerialShard",
-				"link":"https://youtu.be/xAkHSVXMvKA"
-			}
-		]
-	}	
+	}
 }
