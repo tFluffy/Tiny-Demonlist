@@ -91,7 +91,6 @@
 			"shadow inferno",
 			"glitch waves",
 			"HEADACHE",
-			"My Flesh",
 			"Extratone",
 			"The Eminence",
 			"When You Find Me",
@@ -142,7 +141,8 @@
 			"reanimation of hell",
 			"Cave A Neer",
 			"my worst memory",
-			"armaggedon"
+			"armaggedon",
+			"pop"
 		],
 		"progs":[
 			"none"
@@ -198,7 +198,6 @@
 			"life below",
 			"Blue Dandelion",
 			"shadow inferno",
-			"My Flesh",
 			"The Eminence",
 			"infernal playground",
 			"I love Ado",
@@ -427,7 +426,6 @@
 					"pootra",
 					"infernal playground",
 					"life below",
-					"My Flesh",
 					"Cigl",
 					"Cannibal",
 					"the end",
@@ -470,8 +468,7 @@
 	"L3xxxy":{
 			"levels":[
 					"Two point too",
-					"Blue Dandelion",
-					"My Flesh"
+					"Blue Dandelion"
 				],
 				"progs":[
 					"none"
