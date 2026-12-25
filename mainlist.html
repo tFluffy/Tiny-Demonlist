@@ -26,7 +26,7 @@
     <picture>
       <source
         media="(max-width: 600px)"
-        srcset="super-probably-image/logo_short.png"
+        srcset="..super-probably-image/logo_short.png"
       >
       <img
         src="super-probably-image/logo_long.png"
@@ -46,15 +46,15 @@
          <li class = "redir"><a href="index.html">About</a></li>
 
 
-            <img src="super-probably-image/cornerpiece.png" alt="" class="cornerpiece1" width="210" height="209">
+            <img src="../super-probably-image/cornerpiece.png" alt="" class="cornerpiece1" width="210" height="209">
           
-            <img src="super-probably-image/cornerpiece.png" alt="" class="cornerpiece2" width="210" height="209">
+            <img src="../super-probably-image/cornerpiece.png" alt="" class="cornerpiece2" width="210" height="209">
             
 
 
        <li class="dropdown">
         <button type="button" class="dropbtn" onclick="toggleDropdown(event)">
-          <picture> <img id="dropbtnImg" src="super-probably-image/dropdown_open.png" alt="Go To..." >
+          <picture> <img id="dropbtnImg" src="../super-probably-image/dropdown_open.png" alt="Go To..." >
           </picture>
         </button>
          <div class="dropdown-content">
@@ -71,9 +71,12 @@
     <!-- https://iili.io/FvELRf4.png <p><a href = "leaderboard.html">Leaderboard page</a></p>
     <p><a href = "Extendedlist.html">Extended page</a></p> -->
     <div id="levels-container"> 
-      <h1 style = "text-align:center">Main List</h1>
-      <p style = "text-align:center">This section of the list ranks the top 75 levels on here, meaning that these levels are the hardest this list has to offer!<br>Click or tap on the thumbnail for a level to go to its verification video.<h1></h1>
-    </div>
+      <!-- <h1 style="text-align:center">Main List</h1> ORIGINAL "MAIN LIST" TEXT-->
+       <img src="super-probably-image\main_wordart.png" alt="Main List" class="mainlist_wordart" width="674" height="187"> <!-- og width: 684, height: 187-->
+      <p class="mainlist_info">
+      This section of the list ranks the top 75 levels on here, meaning that these levels are the hardest this list has to offer!<br>
+      Click or tap on the thumbnail for a level to go to its verification video.</p><h1></h1>
+      </div>
     <script src="JS/dropdown.js"></script>
     <script src="JS/mainlist.js"></script>
     <script src="JS/collapsible.js"></script>
@@ -83,8 +86,8 @@
      <!-- dropdown content shenanigans, it's december 22nd and I can't get it to actually show when it should -pvz -->
      <!-- UPDATE: it's december 23rd (lying actually. I'm writing this on the 24th) and I figured it out :V -->
      <script>
-  const closedImg = "super-probably-image/dropdown_open.png";
-  const openImg = "super-probably-image/dropdown_close.png";
+  const closedImg = "../super-probably-image/dropdown_open.png";
+  const openImg = "../super-probably-image/dropdown_close.png";
 
   function toggleDropdown(e) {
     e.stopPropagation();
