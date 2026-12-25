@@ -22,9 +22,19 @@
   </head>
    <body style="background-image: url(super-probably-image/bgs/bg_beta.png);">
      <li class="titlebox">
-         <a href="https://tinydemonlist.net">
-           <img src="super-probably-image/foundation/logo_long.png" alt="Tiny Demonlist" class="logo-img" width="316" height="35" />
-         </a>
+  <a href="https://tinydemonlist.net/">
+    <picture>
+      <source
+        media="(max-width: 600px)"
+        srcset="super-probably-image/logo_short.png"
+      >
+      <img
+        src="super-probably-image/logo_long.png"
+        alt="Tiny Demonlist"
+        class="logo-img"
+      >
+    </picture>
+  </a>
        </li>
        <ul class = "nav">
          <li class = "redir"><a href="events.html">Events</a></li>
@@ -35,6 +45,17 @@
          <li class = "redir"><a class="active-nav-item" href="mainlist.html">Main List</a></li>
          <li class = "redir"><a href="index.html">About</a></li>
 
+
+            <img src="super-probably-image/cornerpiece.png" alt="" class="cornerpiece1" width="210" height="209">
+          
+            <img src="super-probably-image/cornerpiece.png" alt="" class="cornerpiece2" width="210" height="209">
+            
+
+       <li class="dropdown">
+           <button type="button" class="dropbtn" onclick="toggleDropdown(event)">
+          <picture> <img id="dropbtnImg" src="super-probably-image/foundation/dropdown_open.png" alt="Go To..." >
+          </picture>
+         </button>
 
        <li class="dropdown">
          <button class="dropbtn">Go To...</button>
@@ -60,6 +81,32 @@
     <script src="JS/collapsible.js"></script>
     <script src="JS/videoresize.js"></script>
   </body>
+
+     <!-- dropdown content shenanigans, it's december 22nd and I can't get it to actually show when it should -pvz -->
+     <!-- UPDATE: it's december 23rd (lying actually. I'm writing this on the 24th) and I figured it out :V -->
+     <script>
+  const closedImg = "super-probably-image/dropdown_open.png";
+  const openImg = "super-probably-image/dropdown_close.png";
+
+  function toggleDropdown(e) {
+    e.stopPropagation();
+    const menu = document.getElementById('navDropdown');
+    const btnImg = document.getElementById('dropbtnImg');
+    const isOpening = menu.style.display !== 'block';
+
+    menu.style.display = isOpening ? 'block' : 'none';
+    btnImg.src = isOpening ? openImg : closedImg;
+  }
+
+  window.addEventListener('click', (e) => {
+    const menu = document.getElementById('navDropdown');
+    const btnImg = document.getElementById('dropbtnImg');
+    if (menu && !e.target.closest('.dropdown')) {
+      menu.style.display = 'none';
+      if (btnImg) btnImg.src = closedImg;
+    }
+  });
+</script>
 
   <script>
     window.addEventListener("scroll", function() {
