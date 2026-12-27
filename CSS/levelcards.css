@@ -380,16 +380,19 @@ template {
   z-index: 11;
 }
 
-.collapsible h3:after {
+.collapsible h3::after {
   content: '\002B';
   color: rgba(255, 254, 254, 0.37);
   -webkit-text-fill-color: rgba(255, 254, 254, 0.37);
+  background: none;
+  -webkit-background-clip: border-box;
+  background-clip: border-box;
   font-weight: lighter;
   float: right;
   margin-left: 5px;
 }
 
-.active h3:after {
+.active h3::after {
   content: "\2212";
 }
 
