@@ -357,7 +357,7 @@ template {
 } */
 .collapsible, .collapsibleBig {
     border-radius: 10px;
-    background-image: url("../super-probably-image/foundation/collapsible_bg.png"); /* old: https://iili.io/FQBkB3B.png */
+    background-image: url("super-probably-image/foundation/collapsible_bg.png"); /* old: https://iili.io/FQBkB3B.png */
     background-position: center;
     background-repeat: repeat-x;
     border: 6px solid #000000; /* first outline */
@@ -409,8 +409,8 @@ template {
   padding: 0 18px;
   max-height: 0;
   overflow: hidden;
-  transition: max-height 0.33s ease-in-out;
-  background-image: url(../super-probably-image/foundation/collapsible2_bg.png);
+  transition: max-height 0.33s ease-out;
+  background-image: url(super-probably-image/foundation/collapsible2_bg.png);
   background-position: center;
   background-repeat: repeat-x;
   border: 6px solid #000000;
