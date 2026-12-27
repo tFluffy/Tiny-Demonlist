@@ -1,6 +1,6 @@
 body {
   background-image: url("../super-probably-image/bgs/bg_beta.png");
-  background-repeat: repeat-x repeat-y;
+  background-repeat: repeat-x, repeat-y;
   background-position: 0 0;
   animation: scrollLeft 60s linear infinite;
 }
