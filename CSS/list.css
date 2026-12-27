@@ -60,6 +60,7 @@ i {
 h3::before,
 h3::after {
   color: #5c5c5c;
+  z-index: 50;
 }
 li, a, .dropdown_content {
   padding-right: 0.2em;
