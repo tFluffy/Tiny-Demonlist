@@ -1,3 +1,20 @@
+body {
+  background-image: url("../super-probably-image/bgs/bg_beta.png");
+  background-repeat: repeat-x;
+  background-position: 0 0;
+  animation: scrollLeft 60s linear infinite;
+}
+
+@keyframes scrollLeft {
+  0% {
+    background-position: 0 0;
+  }
+  100% {
+    /* Change -1000px to match the exact width of your image */
+    background-position: -1000px 0; 
+  }
+}
+
 .toTop:hover{
   cursor: pointer;
 }
