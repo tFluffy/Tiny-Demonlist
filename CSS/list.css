@@ -10,7 +10,7 @@ body {
     background-position-y: -1680px;
   }
   100% {
-    background-position-x: calc(var(--start-x, 0px) - 3440px);
+    background-position-x: calc(var(--start-x, 0px) - 2880px);
     background-position-y: -1680px;
   }
 }
