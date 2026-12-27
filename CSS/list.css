@@ -6,10 +6,10 @@ body {
 }
 @keyframes scrollLeft {
   0% {
-    background-position: var(--start-x, 0px) 0;
+    background-position: var(--start-x, 1440px) 0;
   }
   100% {
-    background-position: calc(var(--start-x, 0px) - 3440px) 0; 
+    background-position: calc(var(--start-x, 1440px) - 3440px) 0; 
   }
 }
 

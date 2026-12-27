@@ -107,12 +107,22 @@
     }
   });
 </script>
-<!-- bg scroll -->
+<!-- bg scroll (y-axis)-->
   <script>
     window.addEventListener("scroll", function() {
       let scrollY = window.scrollY; 
-      let speed = 0.1; // 0.1x scroll speed, adjacent to
+      let speed = 0.1; // 0.1x scroll speed, adjacent to gd's background scroll speed if it were on the y-axis instead of the x-axis
       document.body.style.backgroundPositionY = -(scrollY * speed) + "px";
     });
   </script>
+
+<!-- bg scroll (x-axis)-->
+<script>
+
+  const imageWidth = 1000; 
+  
+  const randomX = Math.floor(Math.random() * imageWidth);
+
+  document.body.style.setProperty('--start-x', `-${randomX}px`);
+</script>
 </html>
