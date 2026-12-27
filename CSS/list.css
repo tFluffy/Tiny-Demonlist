@@ -7,11 +7,11 @@ body {
 @keyframes scrollLeft {
   0% {
     background-position-x: var(--start-x, 0px);
-    background-position-y: -2000px;
+    background-position-y: -2440px;
   }
   100% {
     background-position-x: calc(var(--start-x, 0px) - 3440px);
-    background-position-y: -2000px;
+    background-position-y: -2440px;
   }
 }
 
