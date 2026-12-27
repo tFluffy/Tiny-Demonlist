@@ -73,14 +73,41 @@
       <!-- <h1 style="text-align:center">Extended List</h1> ORIGINAL "EXTENDED LIST" TEXT-->
        <img src="super-probably-image/foundation/extended_wordart.png" alt="Extended List" class="extendedlist_wordart" width="978" height="189"> <!-- og width: 978, height: 189-->
       <p class="mainlist_info">
-      <p style = "text-align:center">This section of the list ranks the levels from #75 to #150 on here! These levels still award points for completing them, but not as many as main list levels.<br>Click or tap on the thumbnail for a level to go to its verification video.</p>
+      <p style = "text-align:center">This section of the list ranks the levels from #75 to #150 on here! These levels still award points for completing them, but not as many as main list levels.<br>
+        Click or tap on the thumbnail for a level to go to its verification video.</p>
     </div>
-    <script src="JS/extended.js"></script>
-    <script src="JS/collapsible.js?"></script>
     <script src="JS/dropdown.js"></script>
+    <script src="JS/extended.js"></script>
+    <script src="JS/collapsible.js"></script>
     <script src="JS/videoresize.js"></script>
   </body>
 
+  <!-- dropdown content shenanigans-->
+       <script>
+  const closedImg = "super-probably-image/foundation/dropdown_open.png";
+  const openImg = "super-probably-image/foundation/dropdown_close.png";
+
+  function toggleDropdown(e) {
+    e.stopPropagation();
+    const menu = document.getElementById('navDropdown');
+    const btnImg = document.getElementById('dropbtnImg');
+    const isOpening = menu.style.display !== 'block';
+
+    menu.style.display = isOpening ? 'block' : 'none';
+    btnImg.src = isOpening ? openImg : closedImg;
+  }
+
+  window.addEventListener('click', (e) => {
+    const menu = document.getElementById('navDropdown');
+    const btnImg = document.getElementById('dropbtnImg');
+    if (menu && !e.target.closest('.dropdown')) {
+      menu.style.display = 'none';
+      if (btnImg) btnImg.src = closedImg;
+    }
+  });
+</script>
+
+<!-- bg scroll -->
   <script>
     window.addEventListener("scroll", function(){
       let scrollY = window.scrollY; 
