@@ -107,7 +107,7 @@
   });
 </script>
 
-<!-- bg scroll -->
+<!-- bg scroll (y-axis) -->
   <script>
     window.addEventListener("scroll", function(){
       let scrollY = window.scrollY; 
@@ -115,4 +115,14 @@
       document.body.style.backgroundPositionY = -(scrollY * speed) + "px";
     });
   </script>
+
+    <!-- bg scroll (x-axis)-->
+  <script>
+
+  const imageWidth = 1000; 
+  
+  const randomX = Math.floor(Math.random() * imageWidth);
+
+  document.body.style.setProperty('--start-x', `-${randomX}px`);
+</script>
 </html>
