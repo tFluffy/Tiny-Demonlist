@@ -59,6 +59,7 @@ i {
 }
 h3::before,
 h3::after {
+  content: "+";
   color: #ffffff31;
   z-index: 50;
 }
