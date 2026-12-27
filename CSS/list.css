@@ -57,12 +57,6 @@ i {
   color: transparent;
   filter: drop-shadow(0 2px 3px rgba(0, 0, 0, 0.8));
 }
-/*h3::after {
-  position: relative;
-  content: "+";
-  -webkit-text-fill-color: #ffffff31;
-  z-index: 50;
-}*/
 li, a, .dropdown_content {
   padding-right: 0.2em;
   background-image: linear-gradient(180deg, #acacac, #8d8d8d);

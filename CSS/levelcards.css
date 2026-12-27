@@ -383,6 +383,7 @@ template {
 .collapsible h3:after {
   content: '\002B';
   color: rgba(255, 254, 254, 0.37);
+  -webkit-text-fill-color: rgba(255, 254, 254, 0.37);
   font-weight: lighter;
   float: right;
   margin-left: 5px;
@@ -394,7 +395,8 @@ template {
 
 .collapsibleBig h1:after {
   content: '\002B';
-  color: rgb(255,255,255);
+  color: rgb(255, 255, 255);
+  -webkit-text-fill-color: rgb(255, 255, 255);
   font-weight: lighter;
   float: right;
   margin-left: 5px;
