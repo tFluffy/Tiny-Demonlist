@@ -60,7 +60,7 @@ i {
 h3::after {
   position: relative;
   content: "+";
-  color: #ffffff31;
+  -webkit-text-fill-color: #ffffff31;
   z-index: 50;
 }
 li, a, .dropdown_content {
