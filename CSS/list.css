@@ -110,7 +110,7 @@ div {
   margin: 0 auto;
   translate: translateY(-50%);
   pointer-events: none;
-  width: clamp(50px, 75vw, 674px);
+  width: clamp(50px, 75vw, 978px);
   height: 187px;
   object-fit: contain;
   object-position: center center;
@@ -132,7 +132,7 @@ div {
   margin: 0 auto;
   translate: translateY(-50%);
   pointer-events: none;
-  width: clamp(50px, 75vw, 674px);
+  width: clamp(50px, 75vw, 768px);
   height: 187px;
   object-fit: contain;
   object-position: center center;
