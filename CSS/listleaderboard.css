@@ -26,14 +26,12 @@ body {
   text-decoration: underline;
 }
 div {
-  text-align: left;
   color: rgba(128,128,128,1);
 }
 
 
 /* font styling */
 h1, h3, h4, p, label {
-  text-align: center;
   padding-right: 0.2em;
   background-image: linear-gradient(180deg, #727272, #4b4b4b);
   -webkit-background-clip: text;
@@ -70,6 +68,9 @@ li, a, .dropdown_content {
 }
 h5, hr {
   color: #5c5c5c
+}
+div, p, b {
+    text-align: center;
 }
 
 /* other styling */
