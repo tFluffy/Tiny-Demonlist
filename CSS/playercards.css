@@ -50,11 +50,11 @@
 }
 .trigger_popup_fricc {
     cursor: pointer;
-    text-align:left;
-    display: inline;
+    text-align: center;
+    display: block;
     font-size: 20px;
     color: #808080;
-    margin: 20px;
+    margin: 8px 0;
     /*font-size: 20px;
     display: inline-block;
     font-weight: bold;*/
