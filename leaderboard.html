@@ -9,10 +9,10 @@
     <meta name="keywords" content="ryan9328,official,geometry,dash,hardest,extreme,insane,demon,list,demonlist,hardest,levels,gmd,gd,typier,game,top,level,levels,player,players,geometry dash, LRR, 60hz, 60HZ, 75hz, 75HZ, geometry dash 60hz demonlist, GD 60hz list">
     <meta name="description" content="A community challenge list that is dedicated to tiny challenges, or challenges under 10 seconds long!">
     <title>Tiny Demonlist</title>
-    <link href="/CSS/levelcards.css?v=2020-10-29" rel="stylesheet" type="text/css" />
-    <link href="/CSS/leaderboard.css?v=2020-10-29" rel="stylesheet" type="text/css" />
-    <link href="/CSS/nav.css?v=2020-10-05" rel="stylesheet" type="text/css" />
-    <link href="/CSS/playercards.css?v=2020-10-29" rel="stylesheet" type="text/css" />
+    <link href="CSS/levelcards.css" rel="stylesheet" type="text/css" />
+    <link href="CSS/leaderboard.css" rel="stylesheet" type="text/css" />
+    <link href="CSS/nav.css?v=2020-10-05" rel="stylesheet" type="text/css" />
+    <link href="CSS/playercards.css" rel="stylesheet" type="text/css" />
     <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Bitter|Bitter:light,bold">
     <script src="https://cdn.jsdelivr.net/npm/sweetalert2@9"></script>
      <link rel="icon" type="image/x-icon" href="super-probably-image/favicons/favicon.ico" />
@@ -21,11 +21,21 @@
     <meta http-equiv="Expires" content="0" />
   </head>
   <body style="background-image: url(super-probably-image/bgs/bg_beta.png);">
-    <li class="titlebox">
-        <a href="https://tinydemonlist.net">
-          <img src="super-probably-image/foundation/logo_long.png" alt="Tiny Demonlist" class="logo-img" width="316" height="35" />
-        </a>
-      </li>
+       <li class="titlebox">
+  <a href="https://tinydemonlist.net/">
+    <picture>
+      <source
+        media="(max-width: 600px)"
+        srcset="super-probably-image/foundation/logo_short.png"
+      >
+      <img
+        src="super-probably-image/foundation/logo_long.png"
+        alt="Tiny Demonlist"
+        class="logo-img"
+      >
+    </picture>
+  </a>
+       </li>
       <ul class = "nav">
         <li class = "redir"><a href="events.html">Events</a></li>
         <li class = "redir"><a class="active-nav-item" href="leaderboard.html">Leaderboard</a></li>
@@ -36,9 +46,18 @@
         <li class = "redir"><a href="index.html">About</a></li>
 
 
-      <li class="dropdown">
-        <button class="dropbtn">Go To...</button>
-        <div class="dropdown-content">
+            <img src="super-probably-image/foundation/cornerpiece.png" alt="" class="cornerpiece1" width="210" height="209">
+          
+            <img src="super-probably-image/foundation/cornerpiece.png" alt="" class="cornerpiece2" width="210" height="209">
+  
+
+
+       <li class="dropdown">
+        <button type="button" class="dropbtn" onclick="toggleDropdown(event)">
+          <picture> <img id="dropbtnImg" src="super-probably-image/foundation/dropdown_open.png" alt="Go To..." >
+          </picture>
+        </button>
+        <div class="dropdown-content" id="navDropdown">
           <a href="index.html">About</a>
           <a href="mainlist.html">Main List</a>
           <a href="extended.html">Extended List</a>
@@ -51,17 +70,54 @@
     </ul>
     <div id="leaderboard" style = "text-align:center"> 
       <h1>Leaderboard</h1>
-      <p>Click on a player's name to see the challenges they have completed, ordered from hardest at the top to easiest at the bottom!<br>This is the leaderboard for classic levels, if you would like to go to the platformer leaderboard, click <a href="platleaderboard.html">here!</a>
+      <p>Click on a player's name to see the challenges they have completed, ordered from hardest at the top to easiest at the bottom!<br>
+        This is the leaderboard for classic levels, if you would like to go to the platformer leaderboard, click <a href="platleaderboard.html">here!</a>
     </div>
-    <script src="/JS/leaderboardcalc.js?v=2020-10-06"></script>
-    <script src="/JS/dropdown.js"></script>
+    <script src="JS/leaderboardcalc.js?v=2020-10-06"></script>
+    <script src="JS/dropdown.js"></script>
   </body>
 
+    <!-- dropdown content shenanigans-->
+     <script>
+  const closedImg = "super-probably-image/foundation/dropdown_open.png";
+  const openImg = "super-probably-image/foundation/dropdown_close.png";
+
+  function toggleDropdown(e) {
+    e.stopPropagation();
+    const menu = document.getElementById('navDropdown');
+    const btnImg = document.getElementById('dropbtnImg');
+    const isOpening = menu.style.display !== 'block';
+
+    menu.style.display = isOpening ? 'block' : 'none';
+    btnImg.src = isOpening ? openImg : closedImg;
+  }
+
+  window.addEventListener('click', (e) => {
+    const menu = document.getElementById('navDropdown');
+    const btnImg = document.getElementById('dropbtnImg');
+    if (menu && !e.target.closest('.dropdown')) {
+      menu.style.display = 'none';
+      if (btnImg) btnImg.src = closedImg;
+    }
+  });
+</script>
+
+<!-- bg scroll (y-axis) -->
   <script>
-    window.addEventListener("scroll", function() {
+    window.addEventListener("scroll", function(){
       let scrollY = window.scrollY; 
       let speed = 0.1; // 0.1x scroll speed
       document.body.style.backgroundPositionY = -(scrollY * speed) + "px";
     });
   </script>
+
+    <!-- bg scroll (x-axis)-->
+  <script>
+
+  const imageWidth = 2880; 
+  
+  const randomX = Math.floor(Math.random() * imageWidth);
+
+  document.body.style.setProperty('--start-x', `-${randomX}px`);
+</script>
 </html>
