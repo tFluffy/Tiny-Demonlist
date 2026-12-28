@@ -3,7 +3,7 @@ var levelPos = [];
 async function loadLeaderboardData() {
   try {
     // Load level list
-    const levelListResponse = await fetch("/JS/levellist.json");
+    const levelListResponse = await fetch("JS/levellist.json");
     const levelListData = await levelListResponse.json();
     
     for(let i = 0; i < levelListData.levels.length; i++){
@@ -16,7 +16,7 @@ async function loadLeaderboardData() {
     console.log("Level list loaded");
 
     // Load main list data
-    const mainListResponse = await fetch("/JS/mainlist.json");
+    const mainListResponse = await fetch("JS/mainlist.json");
     const mainListData = await mainListResponse.json();
     
     let count = 0;
@@ -31,7 +31,7 @@ async function loadLeaderboardData() {
     console.log("Main list data loaded");
 
     // Load leaderboard data
-    const leaderboardResponse = await fetch("/JS/leaderboard.json");
+    const leaderboardResponse = await fetch("JS/leaderboard.json");
     const leaderboardData = await leaderboardResponse.json();
     
     appendDataTwo(leaderboardData);
