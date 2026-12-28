@@ -50,14 +50,10 @@
 }
 .trigger_popup_fricc {
     cursor: pointer;
-    text-align: center;
-    display: table;
+    display: inline-block;
+    margin: 10px 0;
     font-size: 20px;
     color: #808080;
-    margin: 20px auto;
-    /*font-size: 20px;
-    display: inline-block;
-    font-weight: bold;*/
 }
 .trigger_popup_fricc:hover {
     color:#bbbbbb;
