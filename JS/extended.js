@@ -79,14 +79,14 @@ function appendData(data) {
             <h6>None yet! You could be the first victor of this level!</h6>
           `;
         }else{
-        if(i == 0){
+          if(i == 0){
           victor.innerHTML = `
             <h5>Verified by ${level.verifier} <br>Creator Points: ${level.creatorpoints}<br>ID: ${level.id}<hr>Completions:<br></h5>
-            <h6>${level.list[i].name} - <a href = "${level.list[i].link}" target = "_blank">${level.list[i].link}</h6>
+            <h6>${level.list[i].name} - <a href = "${level.list[i].link}" target = "_blank">${level.list[i].link}</a></h6>
           `;
         }else{
           victor.innerHTML = `
-            <h6>${level.list[i].name} - <a href = "${level.list[i].link}" target = "_blank">${level.list[i].link}</h6>
+            <h6>${level.list[i].name} - <a href = "${level.list[i].link}" target = "_blank">${level.list[i].link}</a></h6>
           `;
         }
         }
