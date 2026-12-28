@@ -1,4 +1,4 @@
-/*
+
 .hover_bkgr_fricc{
     background:rgba(0,0,0,.4);
     cursor:pointer;
@@ -44,7 +44,7 @@
     width: 30px;
     height: 30px;
     text-align: center;
-}*/
+}
 .popupCloseButton:hover {
     background-color: #ccc;
 }
