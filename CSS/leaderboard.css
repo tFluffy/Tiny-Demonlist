@@ -1,5 +1,7 @@
 .playerlevelEntry{
   font-size:14px;
+  padding-bottom: 10px;
+  padding-top: 10px;
   float: center;
   color: #a7a7a7;
 }
