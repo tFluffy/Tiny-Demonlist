@@ -229,7 +229,7 @@ function appendDataTwo(dataTwo) {
 }
 
 function display(thisuser){
-fetch("/JS/leaderboard.json")
+fetch("JS/leaderboard.json")
   .then(function (response) {
     return response.json();
   })
