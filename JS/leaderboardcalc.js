@@ -202,7 +202,7 @@ function appendDataTwo(dataTwo) {
   let curRank = 0;
   for (let i = 0; i < zeroindex; i++) {
     //let player = document.createElement("div");
-    let text = document.createElement("p");
+    let text = document.createElement("div");
     if(i == 0 || (i == zeroindex - 1 && allPersonArray[i].score != allPersonArray[i-1].score)){
       curRank += tiecount+1;
     }
