@@ -56,5 +56,7 @@
     color: #808080;
 }
 .trigger_popup_fricc:hover {
-    color:#bbbbbb;
+    color: #ffffff5e;
+    -webkit-text-fill-color: #ffffff5e;
+    background-image: none;
 }
