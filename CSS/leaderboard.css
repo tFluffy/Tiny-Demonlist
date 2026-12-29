@@ -31,10 +31,10 @@
 }
 
 .swal2-confirm {
-  background-color: #3f3f3f !important;
+  background-color: #616161 !important;
   color: #ffffff !important;
 }
 
 .swal2-confirm:hover {
-  background-color: #555555 !important;
+  background-color: #707070 !important;
 }
