@@ -65,9 +65,9 @@
 .playerlevelEntry li {
   text-align: left;
   margin: 3px 0;
-  padding-left: 0;       /* removes the 20px push to the right */
+  padding-left: 0;
   color: #a7a7a7;
-  -webkit-text-fill-color: #a7a7a7; /* fixes invisible numbers from listleaderboard.css */
+  -webkit-text-fill-color: #a7a7a7;
   background-image: none;
 }
 
