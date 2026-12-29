@@ -5,7 +5,7 @@
   list-style-type: decimal;
   list-style-position: inside;
   padding-left: 0;
-  margin-left: 0;
+  margin-left: -15px;
 }
 
 .playerlevelEntry li {
