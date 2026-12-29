@@ -46,7 +46,7 @@
     text-align: center;
 }*/
 .popupCloseButton:hover {
-    background-color: #ccc;
+    background-color: #494949;
 }
 .trigger_popup_fricc {
     cursor: pointer;
@@ -64,4 +64,5 @@
 .playerlevelEntry div,
 .playerlevelEntry li {
   text-align: left;
+  margin: 3px 0;
 }
