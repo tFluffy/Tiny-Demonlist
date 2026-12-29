@@ -1,18 +1,23 @@
-.playerlevelEntry,
-.playerlevelEntry ol,
-.playerlevelEntry ul {
+.swal2-html-container ol {
   text-align: left;
   list-style-type: decimal;
-  list-style-position: inside;
-  padding-left: 0;
-  margin-left: 0;
+  list-style-position: outside;
+  padding-left: 24px;
+  margin: 10px 0 0 0;
 }
 
-.playerlevelEntry li {
+.playerlevelEntry {
+  display: list-item;
   text-align: left;
-  padding-left: 0;
-  margin-left: 0;
-  -webkit-text-fill-color: #a7a7a7;
+  font-size: 14px;
   color: #a7a7a7;
+  -webkit-text-fill-color: #a7a7a7;
   background-image: none;
+  margin: 4px 0;
+  padding-left: 0;
+}
+
+
+.swal2-html-container ol br {
+  display: none;
 }
