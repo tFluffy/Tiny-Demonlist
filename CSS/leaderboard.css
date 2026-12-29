@@ -21,3 +21,29 @@
 .swal2-html-container ol br {
   display: none;
 }
+
+
+.swal2-popup {
+  background: #1e1e1e !important;
+  color: #a7a7a7 !important;
+  border: 6px solid #000000;
+  border-radius: 10px;
+}
+
+
+.swal2-html-container p {
+  background-image: none;
+  -webkit-text-fill-color: #d0d0d0;
+  color: #d0d0d0;
+  text-align: left;
+}
+
+/* Style the OK button to match */
+.swal2-confirm {
+  background-color: #3f3f3f !important;
+  color: #ffffff !important;
+}
+
+.swal2-confirm:hover {
+  background-color: #555555 !important;
+}
