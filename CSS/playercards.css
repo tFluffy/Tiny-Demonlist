@@ -61,6 +61,6 @@
 }
 
 .ol {
-    text-align: left;
+    text-align: left !important;
     margin: 3px 0;
 }
