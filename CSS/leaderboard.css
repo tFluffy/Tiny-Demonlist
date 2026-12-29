@@ -30,15 +30,6 @@
   border-radius: 10px;
 }
 
-
-.swal2-html-container p {
-  background-image: none;
-  -webkit-text-fill-color: #d0d0d0;
-  color: #d0d0d0;
-  text-align: left;
-}
-
-/* Style the OK button to match */
 .swal2-confirm {
   background-color: #3f3f3f !important;
   color: #ffffff !important;
