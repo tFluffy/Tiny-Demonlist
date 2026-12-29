@@ -1,5 +1,16 @@
-.playerlevelEntry{
-  font-size:14px;
-  text-align: center;
+.playerlevelEntry,
+.playerlevelEntry ol,
+.playerlevelEntry ul {
+  text-align: left;
+  list-style-type: decimal;
+  list-style-position: inside;
+  padding-left: 0;
+  margin-left: 0;
+}
+
+.playerlevelEntry li {
+  text-align: left;
+  -webkit-text-fill-color: #a7a7a7;
   color: #a7a7a7;
+  background-image: none;
 }
