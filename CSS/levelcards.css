@@ -454,7 +454,12 @@ div {
 body {
   font-family: helvetica;
 }
-
+/* april fools perhaps?
+.column {
+  float: left;
+  width: 33.33%;
+  padding: 0 10px;
+}*/
 
 /* Remove extra left and right margins, due to padding in columns */
 .row {margin: 0 -5px;}
