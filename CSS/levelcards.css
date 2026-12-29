@@ -478,12 +478,12 @@ body {
 
 /* Responsive columns - centered column layout (vertical) on big screens */
 
-/*
+
 .column {
   display: block;
   width: 100%;
   margin-bottom: 20px;
-}*/
+}
 
 /* Only changes width and centering on screens 1024px and wider */
 @media screen and (min-width: 1024px) {
