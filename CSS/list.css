@@ -57,7 +57,7 @@ i {
   color: transparent;
   filter: drop-shadow(0 2px 3px rgba(0, 0, 0, 0.8));
 }
-li, a, .dropdown_content {
+li, .dropdown_content {
   padding-right: 0.2em;
   background-image: linear-gradient(180deg, #acacac, #8d8d8d);
   -webkit-background-clip: text;
@@ -70,6 +70,15 @@ h5, hr {
 }
 a {
   text-decoration: underline;
+  padding-right: 0.2em;
+  background-image: linear-gradient(180deg, #91B8F1, #5f86c0);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+  color: transparent;
+}
+a:visited {
+    background-image: linear-gradient(180deg, #C58AF9, #935ec2);
 }
 
 /* other styling */
