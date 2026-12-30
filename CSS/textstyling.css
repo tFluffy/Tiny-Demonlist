@@ -36,9 +36,23 @@ li, a, .dropdown_content {
 h5, hr {
   color: #5c5c5c
 }
-a {
-    text-decoration: underline !important ;
+
+/* link underlining */
+a,
+a:link,
+a:visited,
+a * {
+  text-decoration: underline !important;
 }
+.nav a,
+.dropdown-content a {
+  text-decoration: none !important;
+}
+.nav a:hover,
+.dropdown-content a:hover {
+  text-decoration: underline !important;
+}
+
 /* a {
   text-decoration: underline;
   padding-right: 0.2em;
