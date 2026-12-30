@@ -38,17 +38,19 @@ h5, hr {
 }
 
 /* link underlining */
-a,
-a:link,
-a:visited,
-a * {
+a:not(.nav a):not(.dropdown-content a),
+a:not(.nav a):not(.dropdown-content a) * {
   text-decoration: underline !important;
 }
+
 .nav a,
-.dropdown-content a {
+.nav a *,
+.dropdown-content a,
+.dropdown-content a * {
   text-decoration: none !important;
 }
-.nav a:hover,
+
+.nav li a:hover,
 .dropdown-content a:hover {
   text-decoration: underline !important;
 }
