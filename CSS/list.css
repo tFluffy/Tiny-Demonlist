@@ -81,6 +81,15 @@ a:visited {
     background-image: linear-gradient(180deg, #C58AF9, #935ec2);
 }
 
+ul.a {
+  padding-right: 0.2em;
+  background-image: linear-gradient(180deg, #acacac, #8d8d8d);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+  color: transparent;
+}
+
 /* other styling */
 .card button.collapsible {
   filter: drop-shadow(4px 4px 4px rgba(0, 0, 0, 0.5));
