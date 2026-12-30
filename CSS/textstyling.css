@@ -36,6 +36,9 @@ li, a, .dropdown_content {
 h5, hr {
   color: #5c5c5c
 }
+a {
+    text-decoration: underline !important ;
+}
 /* a {
   text-decoration: underline;
   padding-right: 0.2em;
