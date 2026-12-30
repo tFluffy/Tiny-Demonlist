@@ -68,6 +68,9 @@ li, a, .dropdown_content {
 h5, hr {
   color: #5c5c5c
 }
+a {
+  text-decoration: underline;
+}
 
 /* other styling */
 .card button.collapsible {
