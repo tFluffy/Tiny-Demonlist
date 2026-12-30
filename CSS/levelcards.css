@@ -418,6 +418,7 @@ template {
   background-image: url(../super-probably-image/foundation/collapsible2_bg.png);
   background-position: center;
   background-repeat: repeat-x;
+  background-size: auto 100%;
   border: 6px solid #000000;
   position: relative;
   top: -5px;
