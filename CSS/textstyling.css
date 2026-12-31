@@ -37,22 +37,9 @@ h5, hr {
   color: #5c5c5c
 }
 
-/* link underlining */
-a:not(.nav a):not(.dropdown-content a),
-a:not(.nav a):not(.dropdown-content a) * {
-  text-decoration: underline !important;
-}
-
-.nav a,
-.nav a *,
-.dropdown-content a,
-.dropdown-content a * {
-  text-decoration: none !important;
-}
-
-.nav li a:hover,
-.dropdown-content a:hover {
-  text-decoration: underline !important;
+h1.date a {
+  border-bottom: 2px #a0a0a0 !important;
+  padding-bottom: 2px;
 }
 
 /* a {
