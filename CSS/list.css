@@ -48,7 +48,7 @@ div {
   text-align: center;
 }
 
-h1.date {
+h1.date a {
   text-decoration: underline !important;
 }
 
