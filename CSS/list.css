@@ -48,6 +48,10 @@ div {
   text-align: center;
 }
 
+a.date {
+  text-decoration: underline !important;
+}
+
 /* mainlist */
 .mainlist_info {
   text-align: center;
