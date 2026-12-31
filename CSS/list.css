@@ -48,11 +48,6 @@ div {
   text-align: center;
 }
 
-h1.date a {
-  border-bottom: 2px #a0a0a0 !important;
-  padding-bottom: 2px;
-}
-
 /* mainlist */
 .mainlist_info {
   text-align: center;
