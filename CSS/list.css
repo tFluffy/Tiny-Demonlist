@@ -49,7 +49,8 @@ div {
 }
 
 h1.date a {
-  text-decoration: underline !important;
+  border-bottom: 2px #a0a0a0 !important;
+  padding-bottom: 2px;
 }
 
 /* mainlist */
