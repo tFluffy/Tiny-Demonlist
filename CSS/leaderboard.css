@@ -1,5 +1,40 @@
-.playerlevelEntry{
-  font-size:14px;
-  float: left;
+.swal2-html-container ol {
+  text-align: left;
+  list-style-type: decimal;
+  list-style-position: outside;
+  padding-left: 24px;
+  margin: 10px 0 0 0;
+}
+
+.playerlevelEntry {
+  display: list-item;
+  text-align: left;
+  font-size: 14px;
   color: #a7a7a7;
+  -webkit-text-fill-color: #a7a7a7;
+  background-image: none;
+  margin: 4px 0;
+  padding-left: 0;
+}
+
+
+.swal2-html-container ol br {
+  display: none;
+}
+
+
+.swal2-popup {
+  background: #1e1e1e !important;
+  color: #a7a7a7 !important;
+  border: 6px solid #000000;
+  border-radius: 10px;
+}
+
+.swal2-confirm {
+  background-color: #616161 !important;
+  color: #ffffff !important;
+}
+
+.swal2-confirm:hover {
+  background-color: #707070 !important;
 }

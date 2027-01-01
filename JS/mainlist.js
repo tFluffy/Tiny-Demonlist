@@ -1,4 +1,4 @@
-fetch("/JS/mainlist.json")
+fetch("JS/mainlist.json")
   .then(function (response) {
     return response.json();
   })
@@ -106,3 +106,11 @@ function appendData(data) {
     document.body.scrollTop = 0;
     document.documentElement.scrollTop = 0;
   }
+
+const card = document.createElement('div');
+card.classList.add('card');
+
+
+if (level.new) {
+  card.classList.add('new');
+}

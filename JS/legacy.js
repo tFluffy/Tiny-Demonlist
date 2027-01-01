@@ -1,4 +1,4 @@
-fetch("/JS/legacy.json")
+fetch("JS/legacy.json")
   .then(function (response) {
     return response.json();
   })

@@ -3,7 +3,7 @@ var levelPos = [];
 async function loadPlatformerLeaderboardData() {
   try {
     // Load platformer level list
-    const levelListResponse = await fetch("/JS/platformerlevellist.json");
+    const levelListResponse = await fetch("JS/platformerlevellist.json");
     const levelListData = await levelListResponse.json();
     
     for(let i = 0; i < levelListData.levels.length; i++){
@@ -16,7 +16,7 @@ async function loadPlatformerLeaderboardData() {
     console.log("Platformer level list loaded");
 
     // Load main platformer data
-    const mainListResponse = await fetch("/JS/mainplatformer.json");
+    const mainListResponse = await fetch("JS/mainplatformer.json");
     const mainListData = await mainListResponse.json();
     
     let count = 0;
@@ -31,7 +31,7 @@ async function loadPlatformerLeaderboardData() {
     console.log("Main platformer data loaded");
 
     // Load platformer leaderboard data
-    const leaderboardResponse = await fetch("/JS/platleaderboard.json");
+    const leaderboardResponse = await fetch("JS/platleaderboard.json");
     const leaderboardData = await leaderboardResponse.json();
     
     appendDataTwo(leaderboardData);
@@ -262,7 +262,7 @@ function appendDataTwo(dataTwo) {
 }
 
 function display(thisuser){
-fetch("/JS/platleaderboard.json")
+fetch("JS/platleaderboard.json")
   .then(function (response) {
     return response.json();
   })

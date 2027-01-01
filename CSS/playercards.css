@@ -46,19 +46,36 @@
     text-align: center;
 }*/
 .popupCloseButton:hover {
-    background-color: #ccc;
+    background-color: #494949;
 }
 .trigger_popup_fricc {
     cursor: pointer;
-    text-align:left;
-    display: inline;
+    text-align: left;
+    display: inline-block;
+    margin: 10px 0;
     font-size: 20px;
     color: #808080;
-    /*font-size: 20px;
-    margin: 20px;
-    display: inline-block;
-    font-weight: bold;*/
 }
 .trigger_popup_fricc:hover {
-    color:#bbbbbb;
+    filter: brightness(1.6) drop-shadow(0 2px 3px rgba(0, 0, 0, 0.8));
+}
+.playerlevelEntry,
+.playerlevelEntry p,
+.playerlevelEntry div,
+.playerlevelEntry li {
+  text-align: left;
+  margin: 3px 0;
+  padding-left: 0;
+  color: #a7a7a7;
+  -webkit-text-fill-color: #a7a7a7;
+  background-image: none;
+}
+
+.playerlevelEntry ol,
+.playerlevelEntry ul {
+  text-align: left;
+  list-style-type: decimal;
+  list-style-position: inside;
+  padding-left: 0;
+  margin-left: 0;
 }

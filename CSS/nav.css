@@ -1,9 +1,11 @@
 .nav {
   list-style-type: none;
+  position: sticky;
+  top: 0;
   margin: 0;
   padding: 0;
   overflow: visible;
-  background-image: url(https://iili.io/FvEsucB.png); /* original: https://iili.io/FvEsucB.png */
+  background-image: url(../super-probably-image/foundation/nav_bar.png); /* original: https://iili.io/FvEsucB.png */
   background-size: 182px;
   max-width: 100%;
   background-repeat: repeat-x;
@@ -11,6 +13,7 @@
   border-bottom: 6px solid #000000;
   box-shadow: 0 15px 25px rgba(0, 0, 0, 0.3);
   height: 60px;
+  z-index: 200;
 }
 
 .dropdown-content {
@@ -30,8 +33,14 @@
 }
 @media screen and (max-width: 600px) {
   .logo-img {
-    max-height: 20px;
-    max-width: 181px;
+    top: 10px;
+    bottom: auto;
+    left: 10px;
+    transform: none;
+    height: 65%;
+    width: auto;
+    max-width: none;
+    max-height: none;
   }
 }
 .redir {
@@ -54,8 +63,17 @@
   text-decoration: underline;
 }
 
-.active-nav-item {
-  background-color: #ffffff21;
+.nav .active-nav-item {
+  background-color: transparent;
+  background-image: linear-gradient(
+    180deg,
+    rgba(255, 255, 255, 0.103),
+    rgba(255, 255, 255, 0.041)
+  );
+  -webkit-background-clip: border-box;
+  background-clip: border-box;
+  -webkit-text-fill-color: initial;
+  height: 54px;
 }
 
 .titlebox {
@@ -69,24 +87,28 @@
   font-size: 24px;
 }
 
-/* Dropdown Button */
+/* Dropdown Button (obviously)*/
 .dropbtn {
-  display: block;
-  float: right;
-  color: rgba(167,167,167,1);
-  background-color: #40404000;
-  padding: 18px;
-  font-size: 16px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 100%;
+  background-color: transparent;
+  padding: 8px 8px;
   border: none;
-  min-width: 160px;
   cursor: pointer;
-  font-family: Helvetica;
+}
+
+.dropbtn img {
+  height: 40px;
+  width: auto;
+  display: block;
 }
 
 
 @media screen and (max-width: 1080px){
 
-li.dropdown, .dropbtn, .dropdown-content {
+li.dropdown {
   display: block;
 }
 li.redir {
@@ -94,9 +116,9 @@ li.redir {
 }
 }
 
-@media screen and (min-width: 1080px){
+@media screen and (min-width: 1081px){
 
-li.dropdown, .dropbtn, .dropdown-content {
+li.dropdown {
   display: none;
 }
 li.redir {
@@ -104,24 +126,13 @@ li.redir {
 }
 }
 
-/* Dropdown hover behavior */
-.dropbtn:hover,
-.dropbtn:focus {
-  background-color: #ffffff13;
-}
-
-/* Dropdown container */
+/* dropdown container */
 .dropdown {
-  position: relative; 
-  float: right;
-  display: block;
-
-  z-index: 10;
-}
-
-/* Show dropdown on hover */
-.dropdown:hover .dropdown-content {
-  display: block;
+  position: absolute;
+  top: 0;
+  right: 0;
+  float: none;
+  z-index: 202;
 }
 
 /* Dropdown menu */
@@ -133,14 +144,17 @@ li.redir {
   left: auto;
   margin-top: 0;
   border-top: none;
-  background-image: url(https://iili.io/FQBgHss.png); /* original:super-probably-image/foundation/nav_bar_extension.png https://iili.io/FQBgHss.png */
+  background-image: url(../super-probably-image/foundation/nav_bar_extension.png); /* original: https://iili.io/FQBgHss.png */
   background-color: #161616;
   min-width: 0px;
   border-bottom: 6px solid #000000;
   border-left: 6px solid #000000;
   box-shadow: 0 15px 25px rgba(0, 0, 0, 0.3);
-  z-index: 1000;
+  z-index: 200;
   text-align: center;
+}
+.dropdown-content.show {
+  display: block;
 }
 
 /* Dropdown links */
@@ -156,6 +170,41 @@ li.redir {
   text-decoration: underline;
   color: white
 }
-  .dropdown:hover > .dropdown-content {
-  display: block !important;
+
+/* Tiny Demonlist wordart */
+.titlebox {
+  position: sticky;
+  z-index: 201;
+  top: 0;
+}
+
+/* right cornerpiece */
+.cornerpiece1 {
+  position: absolute;
+  top: 60px;
+  left: 0;
+  width: 180px; 
+  height: 180px;
+  pointer-events: none;
+  transform: scaleX(-1);
+}
+
+/* left cornerpiece */
+.cornerpiece2 {
+  position: absolute;
+  top: 60px;
+  right: 0;
+  width: 180px;
+  height: 180px;
+  pointer-events: none;
+}
+/* nav bar text styling*/
+a {
+  padding-right: 0.2em;
+  outline: 2px #000000;
+  background-image: linear-gradient(180deg, #727272, #2c2c2c);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+  color: transparent;
 }

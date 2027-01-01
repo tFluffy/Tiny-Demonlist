@@ -1,4 +1,4 @@
-fetch("/JS/mainplatformer.json")
+fetch("JS/mainplatformer.json")
   .then(function (response) {
     return response.json();
   })

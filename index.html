@@ -7,10 +7,12 @@
     <meta property="og:title" content="Tiny Demonlist">
     <meta property="og:description" content="A community challenge list that is dedicated to tiny challenges, or challenges under 10 seconds long!">
     <meta name="author" content="ryan9328">
-    <meta name="keywords" content="ryan9328,official,geometry,dash,hardest,extreme,insane,demon,list,demonlist,hardest,levels,gmd,gd,typier,game,top,level,levels,player,players,geometry dash, LRR, 60hz, 60HZ, 75hz, 75HZ, geometry dash 60hz demonlist, GD 60hz list">
+    <meta name="keywords" content="tFluffy, official, geometry, dash, hardest, extreme, short, demon, list, demonlist, hardest, levels, gmd, gd, tFluffy, game, top, level, levels, player, players, geometry dash, TDL, tiny, tinylist, tinydemon, 10s, geometry dash tiny demonlist, GD tiny list">
     <meta name="description" content="A community challenge list that is dedicated to tiny challenges, or challenges under 10 seconds long!">
-    <link href="/CSS/levelcards.css?v=2020-10-29" rel="stylesheet" type="text/css" />
-    <link href="/CSS/nav.css?v=2020-10-05" rel="stylesheet" type="text/css" />
+    <link href="CSS/levelcards.css" rel="stylesheet" type="text/css" />
+    <link href="CSS/nav.css" rel="stylesheet" type="text/css" />
+    <link href="CSS/list.css" rel="stylesheet" type="text/css" />
+    <link href="CSS/textstyling.css" rel="stylesheet" type="text/css" />
     <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Bitter|Bitter:light,bold">
      <link rel="icon" type="image/x-icon" href="super-probably-image/favicons/favicon.ico" />
     <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.1.1/jquery.min.js"></script>
@@ -19,18 +21,27 @@
       p{
         font-weight:normal;
       }
-    /* I'm unable to check whether the favicon is working, if it doesn't then change the above discord link to "image/x-icon" and "href=my_favorite_icon.ico" to "href=favicon.ico"*/
     </style>
     <meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate" />
     <meta http-equiv="Pragma" content="no-cache" />
     <meta http-equiv="Expires" content="0" />
   </head>
-  <body style="background-image: url(super-probably-image/bgs/bg_beta.png);">
-    <li class="titlebox">
-        <a href="https://tinydemonlist.net">
-          <img src="super-probably-image/foundation/logo_long.png" alt="Tiny Demonlist" class="logo-img" width="316" height="35" />
-        </a>
-      </li>
+  <body style="background-image: url(super-probably-image/bgs/bg_delta2.png);">
+     <li class="titlebox">
+  <a href="https://tinydemonlist.net/">
+    <picture>
+      <source
+        media="(max-width: 600px)"
+        srcset="super-probably-image/foundation/logo_short.png"
+      >
+      <img
+        src="super-probably-image/foundation/logo_long.png"
+        alt="Tiny Demonlist"
+        class="logo-img"
+      >
+    </picture>
+  </a>
+       </li>
       <ul class = "nav">
         <li class = "redir"><a href="events.html">Events</a></li>
         <li class = "redir"><a href="leaderboard.html">Leaderboard</a></li>
@@ -39,10 +50,21 @@
         <li class = "redir"><a href="extended.html">Extended List</a></li>
         <li class = "redir"><a href="mainlist.html">Main List</a></li>
         <li class = "redir"><a class="active-nav-item" href="index.html">About</a></li>
-       
 
 
-      <li class="dropdown">
+
+            <img src="super-probably-image/foundation/cornerpiece.png" alt="" class="cornerpiece1" width="210" height="209">
+          
+            <img src="super-probably-image/foundation/cornerpiece.png" alt="" class="cornerpiece2" width="210" height="209">
+  
+
+
+       <li class="dropdown">
+        <button type="button" class="dropbtn" onclick="toggleDropdown(event)">
+          <picture> <img id="dropbtnImg" src="super-probably-image/foundation/dropdown_open.png" alt="Go To..." >
+          </picture>
+        </button>
+        <div class="dropdown-content" id="navDropdown">
         <button class="dropbtn">Go To...</button>
         <div class="dropdown-content">
           <a class="active-nav-item" href="index.html">About</a>
@@ -58,8 +80,10 @@
     <!-- <p><a href = "leaderboard.html">Leaderboard page</a></p>
     <p><a href = "Extendedlist.html">Extended page</a></p> -->
     <div id="levels-container"> 
-      <h1 style = "text-align:center">Tiny Demonlist</h1>
-      <h3 style = "text-align:center">A challenge list exclusively for tiny length levels!</a></h3>
+      <!-- <h1 style="text-align:center">Tiny Demonlist</h1> ORIGINAL "TINY DEMONLIST" TEXT-->
+       <img src="super-probably-image/foundation/logo_long.png" alt="Tiny Demonlist" class="about_wordart" width="2072" height="229"> <!-- og width: 2072, height: 229 -->
+      <p class = "about_info"> 
+      A challenge list exclusively for tiny length levels!</a></p>
       <h6 style = "text-align:center">Website built by tFluffy and ThePvzProMaster; Original design from the LRR Demon List</h6>
   
       <div class = "column">
@@ -77,7 +101,7 @@
           </div>
         </div>
       </div>
-    </div>
+   
             <div class = "column">
               <div class = "card">
                 <button class = "collapsibleBig">
@@ -94,7 +118,7 @@
                     </ul>
                     <li><h4>ryan9328</h4></li>
                     <ul>
-                      <li>The developer of the GD LRR Demon List website, which I used to develop this website. As some people may know, I have absolutely no idea how to code, so the repository for this website being open to the public was a huge help. Without that repository, this website would have just stayed as a dream instead of a reality, and I can't thank him enough for making it public. ryan has also credited some people who helped him with developing the GD LRR Demon List site, so if you would like to see that, then click <a target = "_blank" href = "https://tinydemonlist.replit.app/credits.html">here</a>!</li>
+                      <li>The developer of the GD LRR Demon List website, which I used to develop this website. As some people may know, I have absolutely no idea how to code, so the repository for this website being open to the public was a huge help. Without that repository, this website would have just stayed as a dream instead of a reality, and I can't thank him enough for making it public. ryan has also credited some people who helped him with developing the GD LRR Demon List site, so if you would like to see that, then click <a target = "_blank" href = "https://tinydemonlist.net/credits.html">here</a>!</li>
                     </ul>
                     <li><h4>Epic GD</h4></li>
                     <ul>
@@ -118,9 +142,10 @@
         </div>
       </div>
     </div>
-    <script src="/JS/dropdown.js"></script>
-    <script src="/JS/collapsible.js?v=2020-10-05"></script>
-    <script src="/JS/collapsiblebig.js?v=2026-08-15"></script>
+     </div>
+    <script src="JS/dropdown.js"></script>
+    <script src="JS/collapsible.js"></script>
+    <script src="JS/collapsiblebig.js"></script>
   </body>
   
 </html>

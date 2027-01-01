@@ -1,3 +1,20 @@
+body {
+  background-image: url("../super-probably-image/bgs/bg_delta2.png");
+  background-repeat: repeat;
+  background-position: 0 0;
+  animation: scrollLeft 60s linear infinite;
+}
+@keyframes scrollLeft {
+  0% {
+    background-position-x: var(--start-x, 0px);
+    background-position-y: -1680px;
+  }
+  100% {
+    background-position-x: calc(var(--start-x, 0px) - 2880px);
+    background-position-y: -1680px;
+  }
+}
+
 .toTop:hover{
   cursor: pointer;
 }
@@ -9,4 +26,155 @@
 div {
   text-align: left;
   color: rgba(128,128,128,1);
+}
+
+/* other styling */
+.card button.collapsible {
+  filter: drop-shadow(4px 4px 4px rgba(0, 0, 0, 0.5));
+}
+  .toTop:hover{
+  cursor: pointer;
+}
+.toTop{
+  text-align: center;
+  font-size:13px;
+  text-decoration: underline;
+}
+div {
+  text-align: left;
+  color: rgba(128,128,128,1);
+}
+.date {
+  text-align: center;
+}
+
+/* mainlist */
+.mainlist_info {
+  text-align: center;
+  margin: 75px;
+  margin-top: 190px;
+  margin-bottom: 75px;
+}
+.mainlist_wordart {
+  position: absolute;
+  top: 60px;
+  left: 0;
+  right: 0;
+  margin: 0 auto;
+  translate: translateY(-50%);
+  pointer-events: none;
+  width: clamp(50px, 75vw, 674px);
+  height: 187px;
+  object-fit: contain;
+  object-position: center center;
+}
+
+/* extended */
+.extendedlist_info {
+  text-align: center;
+  margin: 75px;
+  margin-top: 190px;
+  margin-bottom: 75px;
+}
+
+.extendedlist_wordart {
+  position: absolute;
+  top: 60px;
+  left: 0;
+  right: 0;
+  margin: 0 auto;
+  translate: translateY(-50%);
+  pointer-events: none;
+  width: clamp(50px, 75vw, 978px);
+  height: 187px;
+  object-fit: contain;
+  object-position: center center;
+}
+
+/* legacy */
+.legacylist_info {
+  text-align: center;
+  margin: 75px;
+  margin-top: 190px;
+  margin-bottom: 75px;
+}
+
+.legacylist_wordart {
+  position: absolute;
+  top: 60px;
+  left: 0;
+  right: 0;
+  margin: 0 auto;
+  translate: translateY(-50%);
+  pointer-events: none;
+  width: clamp(50px, 75vw, 768px);
+  height: 187px;
+  object-fit: contain;
+  object-position: center center;
+}
+
+/* platformer */
+.platformerlist_info {
+  text-align: center;
+  margin: 75px;
+  margin-top: 190px;
+  margin-bottom: 75px;
+}
+
+.platformer_wordart {
+  position: absolute;
+  top: 60px;
+  left: 0;
+  right: 0;
+  margin: 0 auto;
+  translate: translateY(-50%);
+  pointer-events: none;
+  width: clamp(50px, 75vw, 805px);
+  height: 187px;
+  object-fit: contain;
+  object-position: center center;
+}
+
+/* events */
+.events_info {
+  text-align: center;
+  margin: 75px;
+  margin-top: 190px;
+  margin-bottom: 75px;
+}
+
+.event_wordart {
+  position: absolute;
+  top: 60px;
+  left: 0;
+  right: 0;
+  margin: 0 auto;
+  translate: translateY(-50%);
+  pointer-events: none;
+  width: clamp(50px, 75vw, 514px);
+  height: 187px;
+  object-fit: contain;
+  object-position: center center;
+}
+
+/* about */
+.about_info {
+  text-align: center;
+  margin: 75px;
+  margin-top: 190px;
+  margin-bottom: 75px;
+}
+
+.about_wordart {
+  position: absolute;
+  top: 60px;
+  left: 0;
+  right: 0;
+  margin: 0 auto;
+  translate: translateY(-50%);
+  pointer-events: none;
+  width: clamp(50px, 75vw, 514px);
+  height: 187px;
+  object-fit: contain;
+  object-position: center center;
 }
