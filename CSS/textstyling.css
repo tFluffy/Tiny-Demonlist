@@ -37,7 +37,7 @@ h5, hr {
   color: #5c5c5c
 }
 
-h1.date a {
+#levels-container a {
   border-bottom: 2px #a0a0a0 !important;
   padding-bottom: 2px;
 }
