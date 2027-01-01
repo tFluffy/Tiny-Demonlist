@@ -145,5 +145,47 @@
     <script src="JS/collapsible.js"></script>
     <script src="JS/collapsiblebig.js"></script>
   </body>
+    <!-- dropdown content shenanigans -->
+       <script>
+  const closedImg = "super-probably-image/foundation/dropdown_open.png";
+  const openImg = "super-probably-image/foundation/dropdown_close.png";
+
+  function toggleDropdown(e) {
+    e.stopPropagation();
+    const menu = document.getElementById('navDropdown');
+    const btnImg = document.getElementById('dropbtnImg');
+    const isOpening = menu.style.display !== 'block';
+
+    menu.style.display = isOpening ? 'block' : 'none';
+    btnImg.src = isOpening ? openImg : closedImg;
+  }
+
+  window.addEventListener('click', (e) => {
+    const menu = document.getElementById('navDropdown');
+    const btnImg = document.getElementById('dropbtnImg');
+    if (menu && !e.target.closest('.dropdown')) {
+      menu.style.display = 'none';
+      if (btnImg) btnImg.src = closedImg;
+    }
+  });
+</script>
+
+  <!-- bg scroll (y-axis)-->
+  <script>
+    window.addEventListener("scroll", function() {
+      let scrollY = window.scrollY; 
+      let speed = 0.1; // 0.1x scroll speed
+      document.body.style.backgroundPositionY = -(scrollY * speed) + "px";
+    });
+  </script>
+
+  <!-- bg scroll (x-axis)-->
+<script>
+
+  const imageWidth = 2880; 
   
+  const randomX = Math.floor(Math.random() * imageWidth);
+
+  document.body.style.setProperty('--start-x', `-${randomX}px`);
+</script>
 </html>
