@@ -83,7 +83,7 @@ function appendData(data) {
             title="Clicking on the image will take you to the verification video.">
             </div>
             <div class = "title">
-            <h2 class = "Ax20">${counter}. ${level.name}<br><i><span style="font-size: 0.6em;">by ${level.publisher}</span></i></h2>
+            <h2 class = "Ax20">#${counter} - ${level.name}<br><i><span style="font-size: 0.6em;">by ${level.publisher}</span></i></h2>
             <h3>Victors: ${level.list.length} <br>Score: ${Math.round(100*(11.0 / (Math.pow(Math.E, 0.01 * counter))))/100}</h3>
             </div>
             </section>
@@ -103,7 +103,7 @@ function appendData(data) {
             title="Clicking on the image will take you to the verification video.">
             </div>
             <div class = "title">
-            <h2>${counter}. ${level.name}<br><i><span style="font-size: 0.6em;">by ${level.publisher}</span></i></h2>
+            <h2>#${counter} - ${level.name}<br><i><span style="font-size: 0.6em;">by ${level.publisher}</span></i></h2>
             <h3>Creator Points: ${level.creatorpoints}</h3>
             </div>
             </section>
