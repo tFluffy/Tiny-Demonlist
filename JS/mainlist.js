@@ -59,7 +59,7 @@ function appendData(data) {
           title="Clicking on the image will take you to the verification video.">
           </div>
           <div class = "title">
-          <h2>#${counter} - ${level.name}<br><i><span style="font-size: 0.6em;">created by ${level.publisher}</span></i></h2>
+          <h2>#${counter} - ${level.name}<br><i><span style="font-size: 0.6em;">by ${level.publisher}</span></i></h2>
           <h3>Score: ${(250 / (Math.pow(1.05337008, 0.37544272 * (counter - 1)) * Math.pow(counter, 0.0619178))).toFixed(3)}</h3>
           </div>
           </section>
